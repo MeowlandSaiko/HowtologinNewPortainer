@@ -1,0 +1,2 @@
+# HowtologinNewPortainer
+PortainterのTokenの部分でログイン方法が大きく変わった。Tokenの出し方を整理する。
